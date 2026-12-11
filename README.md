@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Davi | DaviTech - Sites, sistemas e automações" width="100%" />
+<img src="assets/banner.svg" alt="Davi | DaviTech TI - Sites, sistemas e automações" width="100%" />
 
 <br/>
 
